@@ -1,2 +1,7 @@
-# demo-san-cristobal
-Demo web para San Cristobal — diseñada por eterlab.
+# San Cristobal
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
